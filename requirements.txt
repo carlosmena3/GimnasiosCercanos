@@ -1,0 +1,2 @@
+# Necesario para hacer las peticiones a la API de OpenStreetMap
+requests==2.31.0

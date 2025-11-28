@@ -1,0 +1,22 @@
+# --- MI ENTORNO VIRTUAL ---
+# Esto no se debe subir porque pesa mucho y cada usuario debe crear el suyo propio.
+# Si subiera esto, daria problemas en otros ordenadores.
+.venv/
+venv/
+env/
+
+# --- ARCHIVOS TEMPORALES DE PYTHON ---
+# Python genera estos archivos automaticamente para ir mas rapido.
+# Son basura que se puede regenerar, asi que no ensucio el repositorio con ellos.
+__pycache__/
+*.py[cod]
+
+# --- CONFIGURACION DE PYCHARM ---
+# Esta carpeta .idea contiene mis ajustes personales de pantalla y ventanas.
+# No le sirve a nadie mas, asi que la ignoro.
+.idea/
+
+# --- ARCHIVOS DEL SISTEMA ---
+# Archivos temporales que a veces crea Windows o Mac (vistas en miniatura, etc).
+Thumbs.db
+.DS_Store
